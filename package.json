@@ -3,16 +3,16 @@
   "version": "1.0.0",
   "description": "tutorial for node js",
   "license": "ISC",
-  "author": "karan",
+  "author": "david",
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "start": "node src/index.js"
+    "start": "node backend/src/index.js",
+    "dev": "nodemon backend/src/index.js"
   },
   "dependencies": {
     "dotenv": "^17.3.1",
     "express": "^5.2.1",
-    "mongoose": "^9.3.3",
-    "nodemon": "^3.1.14"
+    "mongoose": "^9.3.3"
   }
 }
