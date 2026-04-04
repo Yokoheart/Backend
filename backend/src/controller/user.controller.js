@@ -5,7 +5,7 @@ const registerUser = async (req, res) => {
   try {
     //Feilds fill Check
     const { username, email, password } = req.body;
-    if ((!username, !email, !password)) {
+    if (!username || !email || !password) {
       return res.status(400).json({ message: "All feilds are requried!!" });
     }
 
@@ -25,7 +25,7 @@ const registerUser = async (req, res) => {
     //User Created
     res.status(201).json({
       message: "User registered",
-      user: { is: user_id, email: user.email, username: user.username },
+      user: { id: user._id, email: user.email, username: user.username },
     });
   } catch (error) {
     //Catching the server error
@@ -35,4 +35,8 @@ const registerUser = async (req, res) => {
   }
 };
 
+const loginUser = async (req, res) => {
+  try {
+  } catch (error) {}
+};
 export { registerUser };
