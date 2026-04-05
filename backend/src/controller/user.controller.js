@@ -84,7 +84,6 @@ const loginUser = async (req, res) => {
   }
 };
 
-//For loginout
 const logoutUser = async (req, res) => {
   try {
     const { email } = req.body;
@@ -108,4 +107,4 @@ const logoutUser = async (req, res) => {
   }
 };
 
-export { registerUser, loginUser };
+export { registerUser, loginUser, logoutUser };
